@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Don't commit large media if you prefer (optional — remove these lines to include them)
+# assets/music/*.mp3
+# assets/photos/*.jpg
+# assets/photos/*.png
